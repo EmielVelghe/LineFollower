@@ -4,6 +4,6 @@ minimale hard- en software waarmee aangetoond wordt dat duplex kan gecommuniceer
 ### configuratie
 
 ### opmerkingen
-
+    geen schema nodig wifi-module zit in de arduino zelf
 ### gebruiksaanwijzing
 
