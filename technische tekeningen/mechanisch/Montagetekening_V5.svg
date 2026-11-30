@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+<title id="title">LineFollower V5 – mechanische montage</title><desc id="desc">Voorgestelde montage met twee N20-motoren op één aslijn, een dwarse sensorbalk aan de voorkant en twee batterijhouders achterop. Zijaanzicht met circa drie millimeter tussen sensorvlak en rijbaan.</desc>
+<rect width="900" height="600" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#142d36;font-size:15px}.h{font-size:27px;font-weight:bold}.sub{font-size:18px;font-weight:bold}.dim{font-size:13px}.part{fill:#e5f2ef;stroke:#24584e;stroke-width:2}.edge{stroke:#26424b;stroke-width:2;fill:none}.dimline{stroke:#586e75;stroke-width:1;fill:none}.guide{stroke:#677d85;stroke-dasharray:5 4;fill:none}</style>
+<text x="30" y="43" class="h">LineFollower V5 · mechanische montage</text>
+<text x="30" y="71">Voorgestelde indeling · schematisch · maten in mm</text>
+<path d="M30 86H870" class="edge"/>
+<text x="35" y="119" class="sub">Bovenaanzicht</text>
+<rect x="130" y="174" width="216" height="360" rx="5" fill="#f4f6f7" stroke="#26424b" stroke-width="2"/>
+<path class="dimline" d="M130 538v17m216-17v17m-216-6h216m-216-4v8m216-8v8 M115 174h-16m16 360H99m6-360v360m-4-360h8m-8 360h8"/>
+<text x="230" y="572" class="dim">90</text><text x="92" y="400" class="dim" transform="rotate(-90 92 400)">150</text>
+<path class="edge" d="M238 154v-28m-5 7 5-7 5 7"/>
+<text x="255" y="142">Voorzijde</text>
+<rect x="148" y="170" width="180" height="28" rx="3" class="part"/>
+<text x="238" y="189" text-anchor="middle">QTR-8A</text>
+<rect x="148" y="219" width="105" height="45" class="part"/><text x="200" y="246" text-anchor="middle">Nano ESP32</text>
+<rect x="265" y="219" width="70" height="45" class="part"/><text x="300" y="245" text-anchor="middle" class="dim">DRV8833</text>
+<path class="guide" d="M76 325H404"/>
+<rect x="109" y="289" width="18" height="72" rx="4" fill="#364e56"/>
+<rect x="349" y="289" width="18" height="72" rx="4" fill="#364e56"/>
+<path class="edge" d="M126 325h20m185 0h19"/>
+<rect x="144" y="310" width="64" height="30" class="part"/><text x="176" y="331" text-anchor="middle">M1</text>
+<rect x="268" y="310" width="64" height="30" class="part"/><text x="300" y="331" text-anchor="middle">M2</text>
+<rect x="144" y="375" width="188" height="51" rx="5" class="part"/><text x="238" y="406" text-anchor="middle">18650 · houder 1</text>
+<rect x="144" y="434" width="188" height="51" rx="5" class="part"/><text x="238" y="465" text-anchor="middle">18650 · houder 2</text>
+<text x="238" y="518" text-anchor="middle">Experimenteerprint</text>
+<text x="448" y="119" class="sub">Zijaanzicht · sensorhoogte</text>
+<path d="M455 203h352v8H455z" fill="#edf1f2" stroke="#26424b"/><text x="662" y="192">Montagevlak</text>
+<rect x="463" y="211" width="10" height="32" class="part"/><rect x="455" y="243" width="36" height="12" class="part"/>
+<text x="515" y="244">Sensorvlak omlaag</text><path class="dimline" d="M492 249h18"/>
+<circle cx="756" cy="239" r="34" class="edge"/><circle cx="756" cy="239" r="4" class="edge"/>
+<path class="edge" d="M445 273h397"/><text x="775" y="298">Rijbaan</text>
+<path class="dimline" d="M490 255h25m-6 0v18m-4-18h8m-8 18h8"/><text x="521" y="269" class="dim">ca. 3 mm</text>
+<text x="448" y="350" class="sub">Montage op het chassis</text>
+<text x="448" y="382">1. Lijn de motorassen uit. M1 zit links en M2 rechts,</text>
+<text x="468" y="404">gezien in de rijrichting. Laat beide wielen vrijlopen.</text>
+<text x="448" y="441">2. Centreer de sensorbalk vóór de wielen. Stel de</text>
+<text x="468" y="463">hoogte in met de batterijen geplaatst.</text>
+<text x="448" y="500">3. Teken de bevestigingspunten af op de eigen delen.</text>
+<text x="468" y="522">De maat 90 × 150 geldt voor de experimenteerprint.</text>
+</svg>
