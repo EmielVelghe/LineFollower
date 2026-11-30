@@ -3,7 +3,7 @@
 
 |volgnummer|naam|omschrijving|nieuw/recup|kostprijs/stuk|aantal|subtotaal|
 |----------|----|------------|-----------|---------|------|---------|
-| 1 | Arduino Nano ESP32-ESP32-S3 | Microcontroller | nieuw | €21.00 | 1 | €15.12 |
+| 1 | Arduino Nano ESP32-ESP32-S3 | Microcontroller | nieuw | €15.12 | 1 | €15.12 |
 | 2 | DRV8833 Bipolar Stepper Motor and DC-Motor Controller | H-brug | nieuw | €3.00 | 1 | €3.00 |
 | 3 | Aslong JGA12-N20-50 DC Transmission Motor 6V-300RPM | Motor | nieuw | €4.50 | 2 | €9.00 |
 | 4 | XTAR MC1 Li-ion Mini Battery Charger | batterij oplader | nieuw | €4.50 | 1 | €4.50 |
