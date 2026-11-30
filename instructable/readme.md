@@ -8,11 +8,11 @@ Bestel de nieuwe onderdelen uit de [bill of materials](https://github.com/EmielV
 
 ### Stap 2 – Monteer de robot
 
-Monteer de twee N20-motoren volgens de mechanische tekening en bevestig de wielen op de assen. Plaats de sensorbalk voor de wielen, dwars op de rijrichting, met de sensoren naar beneden en ongeveer 3 mm boven het parcours. Bevestig de batterijhouders en de experimenteerprint. Controleer of beide wielen vrij draaien.
+Monteer de twee N20-motoren volgens de [mechanische montagetekening](../technische%20tekeningen/mechanisch/Montagetekening_V5.svg) en bevestig de wielen op de assen. Plaats de sensorbalk voor de wielen, dwars op de rijrichting, met de sensoren naar beneden en ongeveer 3 mm boven het parcours. Bevestig de batterijhouders en de experimenteerprint. Controleer of beide wielen vrij draaien.
 
 ### Stap 3 – Sluit de sensorbalk aan
 
-Verwijder de batterijen en koppel USB los. Volg het [volledige elektrische schema](https://chatgpt.com/library?file_id=libfile_6459ced9d3708191b989a943c3a44499&account_id=personal).
+Verwijder de batterijen en koppel USB los. Volg het [volledige elektrische schema](../code/finaal/LineFollower_V5_Volledig.dxf).
 
 | QTR-8A | Arduino Nano ESP32 |
 |---|---|
@@ -41,7 +41,7 @@ Verbind de plus van de eerste lege houder met de min van de tweede. Verbind de v
 ### Stap 6 – Compileer en upload de sketch
 
 1. Installeer Arduino IDE en installeer via **Boards Manager** het pakket **Arduino ESP32 Boards**.
-2. Download [LineFollower_V5.ino](https://chatgpt.com/library?file_id=libfile_3a9573d5c720819198422c53cf4ee806&account_id=personal) en open het bestand in Arduino IDE. Sta toe dat de IDE de sketch in een gelijknamige map plaatst.
+2. Download [LineFollower_V5.ino](../code/finaal/LineFollower_V5.ino) en open het bestand in Arduino IDE. Sta toe dat de IDE de sketch in een gelijknamige map plaatst.
 3. Sluit de Nano zonder batterijen via de USB-C-datakabel aan op de computer.
 4. Selecteer **Arduino Nano ESP32** en de USB-poort van het bord.
 5. Klik op **Verifiëren** om te compileren. Klik na een geslaagde compilatie op **Uploaden**. Wacht op de uploadbevestiging en koppel USB los.
