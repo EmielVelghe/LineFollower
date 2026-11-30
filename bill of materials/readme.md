@@ -13,6 +13,6 @@
 | 8 | LEDs | LEDs | recup | €0.00 | 2 | €0.00 |
 | 9 | Drukknop | Drukknop | recup | €0.00 | 1 | €0.00 |
 | 10 | | Wielen | recup | €0.00 | 2 | €0.00 |
-| 11 | QTR-8A Reflectance Sensor Array | Sensoren | €18.45 | 1 | €18.45 |
-| Totaal | | | | | €72.57 |
+| 11 | QTR-8A Reflectance Sensor Array | Sensoren | nieuw | €18.45 | 1 | €18.45 |
+| Totaal | | | | | | €72.57 |
 
