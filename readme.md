@@ -7,21 +7,21 @@ lege repository die je als template kan gebruiken om een eigen repository te sta
   
 ## specifications
 
-microcontroller:
+microcontroller: Arduino Nano ESP32
 
-motors: 
+motors: Aslong JGA12-N20-50 DC Transmission Motor 6V-300RPM
 
-h-bridge:
+h-bridge: DRV8833 Bipolar Stepper Motor and DC-Motor Controller
 
-sensors:
+sensors: QTR-8A Reflectance Sensor Array
 
-batteries:
+batteries: XTAR 18650 Li-ion Battery with with Protection Circuit - 3500mAh-10A
 
-wireless communication:
+wireless communication: Arduino Nano ESP32
 
-distance sensor - motors:
+distance sensor - motors: 
 
 weight:
 
-speed: 
+speed: 0.43 m/s
 
